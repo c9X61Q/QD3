@@ -1,0 +1,6 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <queries><package android:name="com.tencent.mobileqq"/></queries>
+    <application android:theme="@android:style/Theme.Material.Light.NoActionBar" android:label="QD3 Probe" android:supportsRtl="true">
+        <activity android:name="dev.qd3.Probe" android:exported="true"/>
+    </application>
+</manifest>

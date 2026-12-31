@@ -1,0 +1,23 @@
+.gradle/
+.idea/
+**/build/
+local.properties
+*.iml
+*.jks
+*.keystore
+*.apk
+.kotlin/
+
+# Local device dumps, screenshots, QA notes and other internal evidence.
+core
+core.*
+*.hprof
+*.log
+*.dex
+*.dump
+*.apks
+*.zip
+.env
+.env.*
+/docs/*
+!/docs/STATUS.md
